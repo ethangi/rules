@@ -1,0 +1,29 @@
+# Fixed-IP 策略：需要稳定出口 IP 的服务
+# 用途：银行、券商、需身份验证或风控严格的服务，避免 IP 漂移触发二次验证
+# 在 Surge 中绑定到固定落地节点或专线策略组
+
+# === 美国银行 / 信用卡 ===
+DOMAIN-SUFFIX,bankofamerica.com
+DOMAIN-SUFFIX,bofa.com
+DOMAIN-SUFFIX,chase.com
+DOMAIN-SUFFIX,jpmorgan.com
+DOMAIN-SUFFIX,wellsfargo.com
+DOMAIN-SUFFIX,usbank.com
+DOMAIN-SUFFIX,capitalone.com
+DOMAIN-SUFFIX,citi.com
+DOMAIN-SUFFIX,citibank.com
+DOMAIN-SUFFIX,americanexpress.com
+DOMAIN-SUFFIX,amex.com
+DOMAIN-SUFFIX,discover.com
+
+# === 美国券商 ===
+DOMAIN-SUFFIX,fidelity.com
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,vanguard.com
+DOMAIN-SUFFIX,etrade.com
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,robinhood.com
+
+# === PayPal / 支付 ===
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com

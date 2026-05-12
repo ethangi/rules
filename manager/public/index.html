@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Surge Rules Manager</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">📜 Surge Rules</div>
+  <div class="git-status" id="gitStatus">读取中…</div>
+  <div class="actions">
+    <button id="btnReload" title="重新读取">⟳</button>
+    <button id="btnCommit" class="primary">提交并推送</button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <span>策略列表</span>
+      <button id="btnNewList" title="新建列表">＋</button>
+    </div>
+    <ul class="list-nav" id="listNav"></ul>
+    <div class="sidebar-footer" id="repoMeta"></div>
+  </aside>
+
+  <section class="main">
+    <div class="main-header">
+      <h2 id="curName">—</h2>
+      <div class="subscription" id="subscription"></div>
+      <div class="main-actions">
+        <button id="btnAddRule" class="primary">＋ 新增规则</button>
+        <button id="btnAddComment">＋ 注释</button>
+        <button id="btnRawEdit">原始编辑</button>
+        <button id="btnDeleteList" class="danger">删除列表</button>
+      </div>
+    </div>
+
+    <div class="rules-wrap">
+      <table class="rules-table" id="rulesTable">
+        <thead>
+          <tr>
+            <th class="col-idx">#</th>
+            <th class="col-type">类型</th>
+            <th class="col-value">值</th>
+            <th class="col-opts">选项</th>
+            <th class="col-act"></th>
+          </tr>
+        </thead>
+        <tbody id="rulesBody"></tbody>
+      </table>
+      <div class="empty" id="emptyHint" hidden>这个列表还没有规则。点击右上角 <b>＋ 新增规则</b> 添加。</div>
+    </div>
+  </section>
+</main>
+
+<!-- 原始编辑弹窗 -->
+<div class="modal" id="rawModal" hidden>
+  <div class="modal-body">
+    <h3>原始编辑：<span id="rawName"></span></h3>
+    <textarea id="rawText" spellcheck="false"></textarea>
+    <div class="modal-actions">
+      <button id="btnRawCancel">取消</button>
+      <button id="btnRawSave" class="primary">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 提交弹窗 -->
+<div class="modal" id="commitModal" hidden>
+  <div class="modal-body">
+    <h3>提交并推送</h3>
+    <p class="hint">将所有 <code>rules/</code> 下的更改 git add + commit + push。</p>
+    <label>变更概览</label>
+    <pre id="commitDiff" class="diff"></pre>
+    <label>Commit 信息</label>
+    <input id="commitMsg" type="text" />
+    <div class="modal-actions">
+      <button id="btnCommitCancel">取消</button>
+      <button id="btnCommitDo" class="primary">提交并推送</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

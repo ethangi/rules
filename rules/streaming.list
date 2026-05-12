@@ -1,0 +1,29 @@
+# Streaming 策略：流媒体服务
+# 通常需要走特定区域节点（美区 / 港区 / 日区）
+
+# === Netflix ===
+DOMAIN-SUFFIX,netflix.com
+DOMAIN-SUFFIX,netflix.net
+DOMAIN-SUFFIX,nflxext.com
+DOMAIN-SUFFIX,nflximg.com
+DOMAIN-SUFFIX,nflximg.net
+DOMAIN-SUFFIX,nflxso.net
+DOMAIN-SUFFIX,nflxvideo.net
+
+# === Disney+ ===
+DOMAIN-SUFFIX,disneyplus.com
+DOMAIN-SUFFIX,disney-plus.net
+DOMAIN-SUFFIX,bamgrid.com
+
+# === YouTube ===
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,googlevideo.com
+
+# === HBO Max ===
+DOMAIN-SUFFIX,hbomax.com
+DOMAIN-SUFFIX,max.com
+
+# === Spotify ===
+DOMAIN-SUFFIX,spotify.com
+DOMAIN-SUFFIX,scdn.co

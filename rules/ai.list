@@ -1,0 +1,23 @@
+# AI 策略：AI 服务
+# 通常需要走非中国大陆/香港的节点
+
+# === OpenAI / ChatGPT ===
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatic.com
+
+# === Anthropic / Claude ===
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+
+# === Google AI ===
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+
+# === Others ===
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com

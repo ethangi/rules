@@ -1,0 +1,36 @@
+# Proxy 策略：默认走代理
+# 国外常用站点、开发者工具、社交平台等
+
+# === 开发者 ===
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,stackoverflow.com
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,docker.io
+
+# === Google ===
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gmail.com
+
+# === 社交 ===
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,t.me
+
+# === 其他 ===
+DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,medium.com

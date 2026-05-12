@@ -1,0 +1,15 @@
+# Reject 策略：广告/追踪拦截
+# 在 Surge 中绑定到 REJECT 策略
+
+# === 广告 ===
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,adnxs.com
+
+# === 追踪 ===
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,mixpanel.com
+DOMAIN-SUFFIX,hotjar.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
