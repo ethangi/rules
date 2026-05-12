@@ -27,3 +27,5 @@ DOMAIN-SUFFIX,robinhood.com
 # === PayPal / 支付 ===
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,paypalobjects.com
+
+DOMAIN-SUFFIX,dunkindonuts.com
